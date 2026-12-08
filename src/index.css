@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", "Plus Jakarta Sans", sans-serif;
+  --font-rounded: "Outfit", "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Theme Palette: Lavender, Light Ocean Blue & Baby Pink */
+  --color-lavender-light: #F5F3FF;
+  --color-lavender-soft: #DDD6FE;
+  --color-lavender-primary: #8B5CF6;
+  --color-lavender-dark: #6D28D9;
+
+  --color-ocean-light: #F0F9FF;
+  --color-ocean-soft: #BAE6FD;
+  --color-ocean-primary: #0EA5E9;
+  --color-ocean-dark: #0369A1;
+
+  --color-pink-light: #FDF2F8;
+  --color-pink-soft: #FBCFE8;
+  --color-pink-primary: #EC4899;
+  --color-pink-dark: #BE185D;
+
+  --color-dark-slate: #0F172A;
+  --color-muted-slate: #64748B;
+  --color-soft-bg: #FAF8FF;
+  --color-border-chic: #E2E8F0;
+}
+
+/* Custom Base Styles */
+body {
+  font-family: var(--font-sans);
+  background-color: #FAF8FF;
+  color: #0F172A;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar for smooth desktop preview */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #F0E6EB;
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E2D4DC;
+}
+
+/* Scanner Glow Animation */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(224, 43, 94, 0.25);
+    opacity: 0.85;
+  }
+  50% {
+    box-shadow: 0 0 32px rgba(224, 43, 94, 0.5);
+    opacity: 1;
+  }
+}
+
+.scanner-glow {
+  animation: pulseGlow 2.5s infinite ease-in-out;
+}
+
+/* Bouncy Buttons */
+.bouncy-hover {
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.bouncy-hover:hover {
+  transform: translateY(-1px) scale(1.015);
+}
+.bouncy-hover:active {
+  transform: translateY(0) scale(0.985);
+}
+
+/* Premium Card (Nykaa-inspired sleek aesthetic) */
+.premium-card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  border: 1px solid #F0E6EB;
+  box-shadow: 0 8px 24px -6px rgba(224, 43, 94, 0.05), 0 2px 8px -2px rgba(30, 27, 29, 0.03);
+  transition: all 0.25s ease;
+}
+
+.premium-card:hover {
+  border-color: #E8D5DF;
+  box-shadow: 0 12px 32px -8px rgba(224, 43, 94, 0.08), 0 4px 12px -2px rgba(30, 27, 29, 0.04);
+}
+
+/* Chic Badge */
+.chic-badge {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 10px;
+  padding: 3px 10px;
+  border-radius: 9999px;
+}
+
+/* Growing Plant Animation */
+@keyframes gentleWind {
+  0%, 100% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(2.5deg) scale(1.02);
+  }
+}
+.wind-plant {
+  animation: gentleWind 4s infinite ease-in-out;
+  transform-origin: bottom center;
+}
+

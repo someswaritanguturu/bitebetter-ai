@@ -1,0 +1,6 @@
+{
+  "name": "Nourvexa",
+  "description": "Nourvexa is a smart health companion and mindful nutrition ecosystem that scans foods, tracks health metrics, guides workouts, and integrates live wearable data.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
